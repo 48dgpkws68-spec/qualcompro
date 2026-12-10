@@ -209,7 +209,7 @@
   if (!small) document.querySelectorAll("[data-count]").forEach(function (el) {
     var end = +el.getAttribute("data-count"), o = { v: 0 };
     ScrollTrigger.create({ trigger: el, start: "top 92%", once: true, onEnter: function () {
-      gsap.to(o, { v: end, duration: 1.6, ease: "power2.out", onUpdate: function () { el.textContent = Math.round(o.v).toLocaleString("nl-NL"); } });
+      gsap.to(o, { v: end, duration: 1.6, ease: "power2.out", onUpdate: function () { el.textContent = Math.round(o.v).toLocaleString(document.documentElement.lang || "nl-NL"); } });
     } });
   });
 
