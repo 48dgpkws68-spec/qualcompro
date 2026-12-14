@@ -61,6 +61,8 @@ O qualcompro é dirigido por Nick van Straaten, um editor independente sediado n
 - [As 10 melhores TV de 50 polegadas até 500 euros de 2026](https://qualcompro.com/melhores/melhores-tv-50-polegadas-ate-500-euros.html): #1 TCL 50Q6C QD-Mini LED
 - [As 10 melhores TV de 65 polegadas até 600 euros de 2026](https://qualcompro.com/melhores/melhores-tv-65-polegadas-ate-600-euros.html): #1 TCL QD-Mini LED 65Q6C
 - [As 10 melhores TV de 55 polegadas até 500 euros de 2026](https://qualcompro.com/melhores/melhores-tv-55-polegadas-ate-500-euros.html): #1 LG QNED 55QNED82A6B
+- [As 10 melhores TV de 55 polegadas até 400 euros de 2026](https://qualcompro.com/melhores/melhores-tv-55-polegadas-ate-400-euros.html): #1 Hisense Hi-QLED 55E7S
+- [As 10 melhores TV de 43 polegadas até 350 euros de 2026](https://qualcompro.com/melhores/melhores-tv-43-polegadas-ate-350-euros.html): #1 Hisense Hi-QLED 43E7S
 - [Os 10 melhores smartwatches para correr até 150 euros de 2026](https://qualcompro.com/melhores/melhores-smartwatches-para-correr-ate-150-euros.html): #1 Garmin Forerunner 55
 - [Melhores TV 65 polegadas até 800 euros (2026)](https://qualcompro.com/melhores/melhores-tv-65-polegadas-ate-800-euros.html): #1 TCL QD-Mini LED 65Q6C
 - [As 10 melhores TV de 75 polegadas até 700 euros de 2026](https://qualcompro.com/melhores/melhores-tv-75-polegadas-ate-700-euros.html): #1 Hisense 75E7Q
@@ -99,6 +101,7 @@ O qualcompro é dirigido por Nick van Straaten, um editor independente sediado n
 ## Desporto e ar livre
 
 - [As 10 melhores bicicletas estáticas até 300 euros de 2026](https://qualcompro.com/melhores/melhores-bicicletas-estaticas-ate-300-euros.html): #1 YOSUDA Bicicleta de spinning magnética com monitor LCD
+- [As 10 melhores bicicletas estáticas até 150 euros de 2026](https://qualcompro.com/melhores/melhores-bicicletas-estaticas-ate-150-euros.html): #1 Cecotec DrumFit Indoor 4000 Magnetic Connected
 - [As 10 melhores passadeiras de corrida até 500 euros de 2026](https://qualcompro.com/melhores/melhores-passadeiras-de-corrida-ate-500-euros.html): #1 Cecotec DrumFit WayHome 1500 Sprint
 - [As 10 melhores máquinas de remo até 300 euros de 2026](https://qualcompro.com/melhores/melhores-maquinas-de-remo-ate-300-euros.html): #1 Cecotec DrumFit Rower 9000 Regatta
 - [Melhores passadeiras de corrida dobráveis (2026)](https://qualcompro.com/melhores/melhores-passadeiras-de-corrida-dobraveis.html): #1 Cecotec DrumFit WayHome 1500 Sprint
@@ -145,6 +148,8 @@ O qualcompro é dirigido por Nick van Straaten, um editor independente sediado n
 - [Melhores portáteis para estudantes até 500 euros (2026)](https://qualcompro.com/melhores/melhores-portateis-para-estudantes-ate-500-euros.html): #1 HP OmniBook 3 16 Snapdragon C 8 GB 256 GB Windows 11
 - [Os 10 melhores portáteis até 900 euros de 2026](https://qualcompro.com/melhores/melhores-portateis-ate-900-euros.html): #1 Lenovo IdeaPad Slim 5 16AKP10 Ryzen AI 5 340
 - [Melhores portáteis para estudantes até 400 euros (2026)](https://qualcompro.com/melhores/melhores-portateis-para-estudantes-ate-400-euros.html): #1 ASUS Chromebook Plus CX3402CVA Core 3 8 GB 128 GB
+- [Melhores portáteis para estudantes até 700 euros (2026)](https://qualcompro.com/melhores/melhores-portateis-para-estudantes-ate-700-euros.html): #1 Dell 16 Core 5 120U 16 GB 512 GB Windows 11
+- [Melhores portáteis com 16 GB de RAM até 700 euros (2026)](https://qualcompro.com/melhores/melhores-portateis-16-gb-ram-ate-700-euros.html): #1 Dell 16 Core 5 120U 16 GB 512 GB Windows 11
 
 ## Gaming
 
