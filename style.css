@@ -523,3 +523,7 @@ section .wrap.narrow.rv{background:rgba(18,10,40,.5);border:1px solid var(--line
 .extras .ex-it p{margin:0;font-size:.9rem;color:var(--ink2);flex:1}
 .extras .ex-it .btn{align-self:flex-start}
 .xmas{margin:14px 0 4px;padding:11px 16px;border-radius:14px;border:1px solid rgba(255,190,80,.45);background:linear-gradient(110deg,rgba(255,190,80,.16),rgba(255,79,120,.1));font-size:.95rem;font-weight:600;line-height:1.4}
+/* 21 dec 2026: podiumfoto's werden onderaan afgesneden (rij groeide mee met de foto) en de kopbalk was tussen 1000 en 1480 px breder dan het scherm */
+.pd .im{grid-template-rows:minmax(0,1fr)}
+@media (max-width:1500px){.nav-cta{display:none}}
+@media (max-width:1200px){.nav .search-wrap{display:none}}
