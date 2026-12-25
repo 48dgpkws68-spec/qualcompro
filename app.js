@@ -99,7 +99,7 @@
       meld.forEach(function (m) { m.remove(); });
       for (var i = 2; i < n - 3; i++) {
         var v = c[i].textContent.trim(); if (!v || leeg.test(v)) continue;
-        if ((v.length < 7 || /^\d/.test(v)) && hd[i]) v = hd[i].textContent.trim() + (fr ? " : " : ": ") + v;
+        if ((v.length < 7 || /^(\d|(yes|no|oui|non|s[iì]|sí|não|sim|nie|tak|ja|nein)(?=[\s,(]))/i.test(v)) && hd[i]) v = hd[i].textContent.trim() + (fr ? " : " : ": ") + v;
         var sp = document.createElement("span"); sp.className = "mi-s"; sp.textContent = v; mi.appendChild(sp); break;
       }
       var nu = pr.querySelector(".vrd.nu") || [].filter.call(meld, function (m) { return m.classList.contains("nu"); })[0], b = document.createElement("b");
