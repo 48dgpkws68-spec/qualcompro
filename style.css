@@ -559,3 +559,21 @@ section .wrap.narrow.rv{background:rgba(18,10,40,.5);border:1px solid var(--line
   .tbl:not(.mt) th{font-size:.64rem;letter-spacing:0}
   .tbl:not(.mt) td.nm{min-width:0}
 }
+/* 25 dec 2026: plakbalk op de telefoon: productnaam over de volle breedte (hooguit twee regels), het voorraadwoord klein achter de prijs */
+.sticky-buy .sm{display:none}
+@media (max-width:640px){
+  .sticky-buy{gap:10px}
+  .sticky-buy img{width:38px;height:38px}
+  .sticky-buy .sl,.sticky-buy .btn .arr{display:none}
+  .sticky-buy .sm{display:inline}
+  .sticky-buy div{font-size:.76rem}
+  .sticky-buy b{font-size:.82rem;line-height:1.2;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+  .sticky-buy .btn-sm{padding:9px 13px;font-size:.8rem}
+}
+/* 25 dec 2026: vergelijkingstabel die op de computer net niet past (app.js zet .krap): kleinere kop, smallere randen en koopknop over twee regels */
+@media (min-width:641px){
+  .krap th,.krap td{padding-left:7px;padding-right:7px}
+  .krap th{font-size:.62rem;letter-spacing:0}
+  .krap td>b{white-space:nowrap}
+  .krap td.bc .btn{white-space:normal;max-width:124px;text-align:center;line-height:1.2;padding:8px 11px;font-size:.8rem}
+}

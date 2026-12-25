@@ -109,6 +109,9 @@
     });
     w.classList.add("mt");
   });
+  /* 25 dec 2026: past de tabel op de computer niet in zijn vak, dan smaller opmaken; anders viel de scorekolom achter de knopkolom */
+  function krap() { document.querySelectorAll(".tbl.mt").forEach(function (w) { w.classList.remove("krap"); if (w.scrollWidth > w.clientWidth + 1) w.classList.add("krap"); }); }
+  krap(); addEventListener("load", function () { krap(); setTimeout(krap, 1500); }); addEventListener("resize", krap);
 
   /* ---------- wisselknop (uitverkocht, dus naar een ander leverbaar model): label klein boven de hele modelnaam, nooit midden in een woord afgekapt ---------- */
   function wisselknop(a) {
