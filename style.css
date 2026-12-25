@@ -575,5 +575,6 @@ section .wrap.narrow.rv{background:rgba(18,10,40,.5);border:1px solid var(--line
   .krap th,.krap td{padding-left:7px;padding-right:7px}
   .krap th{font-size:.62rem;letter-spacing:0}
   .krap td>b{white-space:nowrap}
+  .krap td>b .vrd{white-space:normal;min-width:96px}
   .krap td.bc .btn{white-space:normal;max-width:124px;text-align:center;line-height:1.2;padding:8px 11px;font-size:.8rem}
 }
