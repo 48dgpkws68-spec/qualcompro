@@ -87,6 +87,41 @@
   var qp = new URLSearchParams(location.search).get("q");
   if (qp) document.querySelectorAll("[data-search] input").forEach(function (i, n) { if (n === 0 || i.offsetParent) { i.value = qp; i.dispatchEvent(new Event("input")); } });
 
+  /* ---------- vergelijkingstabel op de telefoon: prijs en voorraad onder de modelnaam (25 dec 2026) ----------
+     Vult per rij een regel met het kenmerk, een regel met de prijs van nu plus de voorraadmelding uit de cellen van dezelfde rij. style.css toont die alleen tot 640 px. */
+  document.querySelectorAll(".tbl").forEach(function (w) {
+    var t = w.querySelector("table"); if (!t || !t.querySelector("td.nm") || !t.querySelector("td.bc")) return;
+    var hd = t.querySelectorAll("thead th"), fr = (html.lang || "").slice(0, 2) === "fr", leeg = /^(-|none|unknown|not (stated|specified|given|listed)|non (indiqu|pr[ée]cis|communiqu|dichiar|specific|indicat)|nie podan|brak danych|no (indic|especific)|n[ãa]o (indic|especific)|nicht angegeben|keine angabe)/i;
+    t.querySelectorAll("tbody tr").forEach(function (r) {
+      var c = r.children, n = c.length, nm = r.querySelector("td.nm"); if (n < 5 || !nm) return;
+      var mi = document.createElement("span"), regel = document.createElement("span"), pr = c[n - 3].cloneNode(true), meld = pr.querySelectorAll(".vrd");
+      mi.className = "mi"; regel.className = "mi-r";
+      meld.forEach(function (m) { m.remove(); });
+      for (var i = 2; i < n - 3; i++) {
+        var v = c[i].textContent.trim(); if (!v || leeg.test(v)) continue;
+        if ((v.length < 7 || /^\d/.test(v)) && hd[i]) v = hd[i].textContent.trim() + (fr ? " : " : ": ") + v;
+        var sp = document.createElement("span"); sp.className = "mi-s"; sp.textContent = v; mi.appendChild(sp); break;
+      }
+      var nu = pr.querySelector(".vrd.nu") || [].filter.call(meld, function (m) { return m.classList.contains("nu"); })[0], b = document.createElement("b");
+      b.textContent = nu ? nu.getAttribute("data-p") : pr.textContent.trim(); regel.appendChild(b); mi.appendChild(regel);   /* staat er een prijs van nu, dan is dat de prijs die telt */
+      meld.forEach(function (m) { if (m !== nu) mi.appendChild(m); });
+      (nm.querySelector(".ti > span") || nm).appendChild(mi);
+    });
+    w.classList.add("mt");
+  });
+
+  /* ---------- wisselknop (uitverkocht, dus naar een ander leverbaar model): label klein boven de hele modelnaam, nooit midden in een woord afgekapt ---------- */
+  function wisselknop(a) {
+    var naam = (a.title || "").replace(/ *[(].*/, "").trim(), i = a.textContent.indexOf(naam.slice(0, 42)); if (!naam || i < 1 || a.querySelector(".wn")) return;
+    var label = a.textContent.slice(0, i).trim(), kort = naam;
+    while (kort.length > 44 && kort.indexOf(" ") > 0) kort = kort.slice(0, kort.lastIndexOf(" ")).replace(/[\s,;:+/-]+$/, "");
+    kort = kort.replace(/\s+(avec|et|de|with|and|con|e|com|z|i|mit|und|pour|for|per|para|do)$/i, "");
+    var l = document.createElement("small"), n = document.createElement("span"); l.className = "wl"; l.textContent = label + " "; n.className = "wn"; n.textContent = kort + " \u2192";
+    a.textContent = ""; a.appendChild(l); a.appendChild(n);
+  }
+  document.querySelectorAll("a[data-w]").forEach(wisselknop);
+  if (window.MutationObserver) new MutationObserver(function (ms) { ms.forEach(function (m) { if (m.target.hasAttribute("data-w")) wisselknop(m.target); }); }).observe(document.body, { subtree: true, attributes: true, attributeFilter: ["data-w"] });
+
   /* ---------- spotlight-hover op kaarten ---------- */
   if (!touch) document.querySelectorAll(".spot").forEach(function (el) {
     el.addEventListener("pointermove", function (e) { var r = el.getBoundingClientRect(); el.style.setProperty("--mx", (e.clientX - r.left) + "px"); el.style.setProperty("--my", (e.clientY - r.top) + "px"); });

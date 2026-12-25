@@ -527,3 +527,35 @@ section .wrap.narrow.rv{background:rgba(18,10,40,.5);border:1px solid var(--line
 .pd .im{grid-template-rows:minmax(0,1fr)}
 @media (max-width:1500px){.nav-cta{display:none}}
 @media (max-width:1200px){.nav .search-wrap{display:none}}
+
+/* 25 dec 2026: knop die naar een ander leverbaar model gaat (data-w uit WISSEL_JS): leesbaar blokje in plaats van een oranje bol */
+.btn[data-w]{display:inline-block;max-width:230px;padding:9px 14px;border-radius:14px;text-align:left;line-height:1.2;font-size:.82rem;white-space:normal}
+.btn[data-w] .wl{display:block;margin-bottom:2px;font-size:.72rem;font-weight:600;opacity:.92}
+.btn[data-w] .wn{display:block}
+/* 25 dec 2026: vergelijkingstabel op de telefoon als lijst zonder zijwaarts vegen; app.js zet .mt en vult .mi */
+.mi{display:none}
+@media (max-width:640px){
+  .tbl.mt{overflow:hidden}
+  .mt table,.mt tbody{display:block;min-width:0;width:100%}
+  .mt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .mt tbody tr{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px 10px;padding:12px;border-bottom:1px solid var(--line)}
+  .mt tbody tr:last-child{border-bottom:0}
+  .mt tbody td{display:none;padding:0;border:0}
+  .mt tbody td:first-child,.mt tbody td.nm,.mt tbody td.bc{display:block}
+  .mt tbody td.nm{min-width:0;overflow-wrap:anywhere}
+  .mt tbody td.bc,.theme-light .mt tbody td.bc,.theme-light .mt tbody tr:hover td.bc{position:static;grid-column:2;padding:0;background:none;box-shadow:none}
+  .mt .ti{display:flex;align-items:flex-start;gap:12px}
+  .mt .ti img{width:52px;height:52px}
+  .mt .ti>span{flex:1 1 0;min-width:0}
+  .mt td.nm .mi{display:block;margin-top:3px;font-weight:500;line-height:1.35}
+  .mt .mi-s{display:block;font-size:.8rem;color:var(--ink2)}
+  .mt .mi-r{display:block;white-space:nowrap;font-size:.92rem}
+  .mt .mi .vrd{margin-top:1px;font-size:.74rem!important;line-height:1.3}
+  .sticky-buy .btn[data-w]{max-width:176px;padding:8px 11px;font-size:.76rem}
+  .mt td.bc .btn{max-width:100%;padding:8px 14px;font-size:.82rem;box-shadow:none}
+  /* tabel zonder koopknop (stroomkosten, duel): past op het scherm in plaats van zijwaarts vegen */
+  .tbl:not(.mt) table{min-width:0;width:100%}
+  .tbl:not(.mt) th,.tbl:not(.mt) td{padding:10px 7px;font-size:.8rem;white-space:normal;overflow-wrap:break-word}
+  .tbl:not(.mt) th{font-size:.64rem;letter-spacing:0}
+  .tbl:not(.mt) td.nm{min-width:0}
+}
