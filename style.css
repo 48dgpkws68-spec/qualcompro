@@ -578,3 +578,6 @@ section .wrap.narrow.rv{background:rgba(18,10,40,.5);border:1px solid var(--line
   .krap td>b .vrd{white-space:normal;min-width:96px}
   .krap td.bc .btn{white-space:normal;max-width:124px;text-align:center;line-height:1.2;padding:8px 11px;font-size:.8rem}
 }
+
+/* 28 dec 2026: koopknop op mobiel in het eerste scherm */
+@media(max-width:640px){.ghero .kort{font-size:.96rem;line-height:1.45;padding:10px 13px}.ghero .kort .kort2{display:none}}
